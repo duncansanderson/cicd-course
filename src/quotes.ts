@@ -8,7 +8,7 @@ export const quotes: Quote[] = [
     {
         id: 1,
         text: 'Make it work, then maketh it better.',
-        category: 'codin',
+        category: 'coding',
     },
     {
         id: 2,
@@ -27,7 +27,7 @@ export const quotes: Quote[] = [
     },
     {
         id: 1,
-        text: 'A good question is half a solution.',
+        text: 'A good question is half a solution!',
         category: 'debugging',
     },
 ];
