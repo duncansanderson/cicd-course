@@ -27,7 +27,7 @@ export const quotes: Quote[] = [
     },
     {
         id: 1,
-        text: 'A good question is half a solution.',
+        text: 'A good question is half a solution!',
         category: 'debugging',
     },
 ];
